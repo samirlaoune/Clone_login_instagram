@@ -1,0 +1,466 @@
+/* GERAL */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+body {
+    background-color: #FAFAFA;
+}
+
+/* CONTAINERS */
+#main-container {
+    display: flex;
+    margin-top: 30px;
+}
+
+#banner-container,
+#form-container {
+    flex: 1 1 0;
+    width: 50%;
+}
+
+#banner-container {
+    text-align: right;
+}
+
+#banner-container img {
+    width: 100%;
+    margin-right: 65px;
+    margin-top: 25px;
+    max-width: 380px;
+}
+
+#form-container {
+    text-align: center;
+}
+
+/* LOGIN FORM */
+#form-box {
+    background-color: #FFF;
+    border: 1px solid #DBDBDB;
+    width: 350px;
+    margin-top: 30px;
+}
+
+#logo-insta {
+    width: 175px;
+    height: 51px;
+    margin: 30px auto 12px;  
+    /* 30px em cima, automatico nas laterais e 12px em baixo */
+}
+
+#login-form {
+    margin-top: 20px;
+}
+
+#login-form input {
+    border: 1px solid #DBDBDB;
+    display: block;
+    font-size: 12px;
+    padding: 12px 9px;
+    background-color: #FAFAFA;
+    border-radius: 3px;
+    width: 268px;
+    margin: 5px auto;
+}
+
+/* Aplicar regras somente para um tipo específico de input */
+#login-form input[type="submit"] {
+    background-color: #B2dFFC;
+    color: #FFF;
+    margin-top: 15px;
+    border-radius: 5px;
+    height: 30px;
+    font-size: 13px;
+    padding: 0;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .5s;
+}
+
+#login-form input[type="submit"]:hover {
+    background-color: #0486dc;
+}
+
+/* SEPARADOR */
+.separator {
+    position: relative;
+}
+
+.line {
+    border-top: 1px solid #DBDBDB;
+    width: 268px;
+    margin: 25px auto 35px;
+}
+
+.separator span {
+    position: absolute;
+    text-transform: uppercase;
+    color: #BBB;
+    background-color: #FFF;
+    top: -6px;
+    width: 50px;
+    margin-left: -25px;
+    font-size: 14px;
+}
+
+/* FACEBOOK LOGIN */
+#facebook-login {
+    margin-bottom: 25px;
+}
+
+#facebook-login a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #385185;
+}
+
+#facebook-login img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+#facebook-login span {
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 1px;
+}
+
+/* ESQUECEU A SENHA  */
+#forgot-pass {
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+#forgot-pass a  {
+    text-decoration: none;
+    color: #373799;
+}
+
+/* REGISTER */
+#register-container {
+    border: 1px solid #DBDBDB;
+    background-color: #FFF;
+    width: 350px;
+    margin-top: 10px;
+    padding: 25px;
+}
+
+#register-container p {
+    font-size: 14px;
+    color: #262626;
+}
+
+#register-container a {
+    color: #4a95f6;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .5s;
+}
+
+#register-container a:hover {
+    color:#94c3ff;
+}
+
+/* GET APP */
+#get-app-container {
+    text-align: center;
+    width: 350px;
+}
+
+#get-app-container p {
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+#get-app-container a {
+    text-decoration: none;
+}
+
+#get-app-container img {
+    width: 136px;
+    height: 40px;
+}
+
+/* FOOTER */
+footer {
+    text-align: left;
+    width: 1000px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer #footer-links {
+    display: flex;
+    list-style: none;
+}
+
+#footer-links li {
+    margin-right: 10px;
+}
+
+#footer-links a,
+#copyright {
+    text-decoration: none;
+    color: #8e8e8e;
+    font-size: 12px;
+}
+
+#copyright {
+    margin-top: 10px;
+}
+
+/* RESPONSIVIDADE */
+/* MOBILE */
+@media (max-width: 450px){
+    body {
+        background-color: #FFF;
+    }
+
+    #banner-container {
+        display: none;
+    }
+
+    #main-container,
+    #form-box {
+        margin-top: 0;
+    }
+
+    #form-container,
+    #form-box,
+    #register-container,
+    #get-app-container {
+        width: 100%;
+        border: none;
+    }
+
+    footer {
+        width: 90%;
+        
+    }
+
+    #footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+}
+
+
+/* FACEBOOK */
+.maincontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #F2F4F7;
+    padding: 0;
+}
+
+.logo-container {
+    text-align: center;
+    height: 100px;
+    margin-top: 1px;
+}
+
+.logo-container img {
+    width: 240px;
+    height: 100px;
+    margin-top: 10px;
+}
+
+.aviso-container {
+    border: 1px solid rgb(20, 93, 227);
+    margin-top: 1px;
+    width: 50%;
+    padding: 9px;
+    border-radius: 3px;
+    background: #FFF;
+}
+
+.form-container {
+    border: 1px solid transparent;
+    width: 30%;
+    height: 50%;
+    margin-top: 10px;
+    margin-bottom: 82px;
+    text-align: center;
+    padding: 10px;
+    background: #FFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.form-container h3 {
+    font-size: 20px;
+    font-weight: 100;
+    margin-top: 12px;
+}
+
+.form-aviso {
+    border: 1px solid #e2c822;
+    font-size: 14px;
+    background-color: #fff9d7;
+    margin: 20px 11px 6px;
+    padding: 10px;
+    width: 90%;
+}
+
+.form-aviso p {
+    font-size: 12px;
+}
+
+.form-login {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-login input {
+    margin: 8px 0;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-login input[type="submit"] {
+    font-weight: bold;
+    color: #fff;
+    background-color: #1877F2;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.form-login input[type="submit"]:hover {
+    background-color: #1765cb;
+}
+
+.forget-account {
+    padding: 5px;
+    font-size: 14px;
+}
+
+.forget-account a {
+    text-decoration: none;
+    color: #0486dc;
+}
+
+.forget-account a:hover {
+    text-decoration: underline;
+}
+
+.separator2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 98%;
+    margin: 15px auto;
+}
+
+.line2 {
+    flex: 1;
+    border-top: 1.5px solid #DBDBDB;
+}
+
+.separator2 span {
+    margin: 0 10px;
+    text-transform: lowercase;
+    color: #BBB;
+    background-color: #FFF;
+    font-size: 12px;
+    padding: 0 10px;
+    top: -1;
+}
+
+
+.btn-criar-conta button {
+    color: #FFF;
+    background: #42B72A;
+    padding: 12px 16px;
+    font-size: 17px;
+    border: transparent;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.btn-criar-conta button:hover {
+    background-color: #2a8219;
+}
+
+/* FOOTER */
+.footer {
+    height: 180px;
+    padding: 15px 0px;
+}
+
+.languages {
+    margin-top: 10px;
+}
+
+.languages a {
+    font-size: 12px;
+    margin-right: 4px;
+    text-decoration: none;
+    color: #8e8e8e;
+    font-weight: 400;
+}
+
+.languages button {
+    width: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    border: 1px solid #948e8e;
+    color: #363333;
+    cursor: pointer;
+}
+
+.languages, 
+.links {
+    width: 980px;
+    margin-left: 120px
+}
+
+.borda {
+    border-bottom:  1px solid #d7caca;
+    margin-top: 10px;
+}
+
+.links {
+    margin-top: 10px;
+    
+}
+
+.links ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    line-height: 18px;
+    
+}
+
+.links li {
+    margin-left: 16px;
+    
+}
+
+.links a {
+    text-decoration: none;
+    color: #8e8e8e;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
